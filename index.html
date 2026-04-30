@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduFlow AI - Dashboard de Estudos</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="container">
+        <nav class="sidebar">
+            <div class="logo">
+                <i class="fas fa-rocket"></i>
+                <span>EduFlow AI</span>
+            </div>
+            <ul>
+                <li class="active"><i class="fas fa-home"></i> Início</li>
+                <li><i class="fas fa-calendar-alt"></i> Prazos</li>
+                <li><i class="fas fa-comments"></i> WhatsApp Digest</li>
+                <li><i class="fas fa-cog"></i> Configurações</li>
+            </ul>
+        </nav>
+
+        <main class="content">
+            <header>
+                <h1>Olá, Estudante de ADS! 👋</h1>
+                <p>Aqui está o que sua IA organizou para hoje, 30 de abril.</p>
+            </header>
+
+            <section class="ai-summary">
+                <div class="ai-icon">
+                    <i class="fas fa-robot"></i>
+                </div>
+                <div class="ai-text">
+                    <h3>Resumo Inteligente do Dia</h3>
+                    <p>Detectei <strong>3 novos prazos</strong> no Classroom e <strong>1 aviso importante</strong> no
+                        grupo de WhatsApp da turma. Sua tarde está livre, mas o projeto de Empreendedorismo vence em
+                        24h.</p>
+                </div>
+            </section>
+
+            <div class="grid">
+                <div class="card">
+                    <h3><i class="fas fa-exclamation-circle"></i> Urgente (Próximas 24h)</h3>
+                    <div class="task-item high">
+                        <span>Canvas de MVP - Empreendedorismo</span>
+                        <small>Classroom • 23:59 amanhã</small>
+                    </div>
+                    <div class="task-item medium">
+                        <span>Lista de Exercícios - Estrutura de Dados</span>
+                        <small>WhatsApp • Sexta-feira</small>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h3><i class="fas fa-sync"></i> Fontes Integradas</h3>
+                    <div class="source">
+                        <i class="fab fa-whatsapp color-wa"></i>
+                        <span>WhatsApp (12 mensagens resumidas)</span>
+                    </div>
+                    <div class="source">
+                        <i class="fas fa-graduation-cap color-gc"></i>
+                        <span>Google Classroom (2 novas tarefas)</span>
+                    </div>
+                    <div class="source">
+                        <i class="fas fa-envelope color-gm"></i>
+                        <span>Gmail (Nenhum aviso acadêmico)</span>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+</body>
+
+</html>
